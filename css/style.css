@@ -1,0 +1,835 @@
+/* common css start  */
+
+   @import url('https://fonts.cdnfonts.com/css/nexa-bold');
+   
+
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    color: #fff;
+}
+ol,ul{
+    list-style-type: none;
+}
+img{
+    vertical-align: middle;
+    max-width: 100%;
+}
+body{
+      font-family: 'Nexa', sans-serif;
+                                                
+    
+}
+h1,h2,h3,h4,h5,h6,p,span,input,textarea,div,section,ol,ul,dl,small,big,nav,header,footer,.navbar,.btn,button,img{
+    margin: 0;
+    padding: 0;
+}
+
+.bg{
+     background: url(../images/bg.png);
+     background-size: cover;
+     background-repeat: no-repeat;
+     max-width: 100%;
+     z-index: -9999;
+     padding: 10px 0;
+     
+     
+}
+
+.ex-col{
+    width: 18%;
+}
+
+
+/* common css end  */
+
+
+/* logo par start  */
+
+.logo{
+    margin: 30px 0;
+}
+
+
+/* logo par end  */
+
+
+/* menu part start  */
+
+.line{
+    height: 10px ;
+    width: 2px ;
+    color: #af4c18;
+}
+
+.nav-item{
+    margin-left: 10px ;
+    font-family: 'Nexa', sans-serif;
+    font-size: 14px ;
+                                                
+}
+
+.nav-item:first-child{
+    margin-left: 0;
+}
+
+.clr{
+    color: #fff;
+}
+
+.clr span{
+    color: #fa8729;
+}
+
+.active{
+    color: #fa8729;
+}
+.clr:hover{
+    color: #fa8729;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(250, 135, 41, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+
+/* menu part end   */
+
+
+
+    /* secondroy menu start */
+
+    .second-menu{
+        padding: 15px 0;
+    }
+
+
+     .navbar-custom {         
+          
+            border: 1px solid #af4c18;
+            margin: 5px auto;
+            padding:12px  0;
+            border-radius: 5px ;
+            padding-left: 50px ;
+            
+        }
+
+        
+        .navbar-custom .nav-link {
+            color: #fff; 
+            text-transform: uppercase;
+            font-weight: 500;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            font-size: 15px ;
+            font-family: 'Nexa', sans-serif;
+                                                
+        }
+        .navbar-custom .nav-link:hover,
+        .navbar-custom .nav-link:focus {
+            color: #fa8729;
+        }
+
+        .navbar-custom .search-input {
+            background-color: transparent; 
+            border: none;
+            color: #ffffff; 
+        }
+
+        
+        .navbar-custom .search-input::placeholder {
+            color: #fff;
+            opacity: 0.5;
+            font-size: 12px ;
+        }
+
+        .navbar-custom .search-input:focus {
+            background-color: transparent;
+            box-shadow: none;
+            color: #ffffff;
+            border-color: #f3a63f;
+        }
+
+        .navbar-custom .btn-search {
+            color: #f7f7f7; 
+            font-size: px ;
+            margin-right: 30px;
+        }
+
+        .navbar-custom .btn-search:hover {
+            color: #fa8729;
+        }
+
+
+        .navbar-custom .navbar-toggler {
+            border: none; 
+            padding: 0;
+            font-size: 15px ; 
+        }
+        
+        .navbar-custom .navbar-toggler:focus {
+            box-shadow: none; 
+        }
+
+   
+        .navbar-custom .navbar-toggler-text {
+            color: #f3a63f;
+            text-transform: uppercase; 
+            font-weight: 500;
+        }
+
+        .navbar-custom .navbar-toggler-text:hover {
+            color: #ffffff;
+        }
+
+    /* secondroy menu start  */
+
+    /* banner section start  */
+
+    .banner-section{
+        position: relative;
+    }
+
+
+.banner-section .facebook h4 {
+    color: #fff;
+    font-family: 'Nexa', sans-serif;
+    font-weight: 700;
+    background-color: #af4c18; 
+    padding: 12px 40px; 
+    font-size: 22px; 
+    white-space: nowrap;
+    position: fixed; 
+    right: 1%; 
+    top: 26.5%; 
+    transform: translateY(-50%) rotate(-90deg); 
+    transform-origin: right center; 
+    z-index: 999;
+    cursor: pointer;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.2); 
+}
+
+/* responsive */
+@media (max-width: 991.98px) {
+    .banner-section .facebook h4 {
+        display: none !important;
+    }
+}
+
+.banner{
+    padding: 20px 0;
+}
+.silder-banner {
+    width: 100% !important; 
+    max-width: 1140px !important; 
+    margin-left: auto !important;
+    margin-right: auto !important;
+    float: none !important;
+    display: block !important; 
+    box-shadow: 0px 10px 10px -5px rgba(0,0,0,0.5);
+}
+
+
+/* Owl Carousel Navigation Design (Arrows) */
+.silder-banner .owl-nav button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.2) !important; 
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+    color: #fff !important;
+    font-size: 20px !important;
+    transition: 0.3s;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.silder-banner .owl-nav button:hover {
+    background: #fa8729 !important;
+    border-color: #fa8729 !important;
+}
+
+
+.silder-banner .owl-nav .owl-prev {
+    left: 20px;
+}
+
+
+.silder-banner .owl-nav .owl-next {
+    right: 20px;
+}
+
+
+.silder-banner .owl-dots {
+    position: absolute;
+    top: 105%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.silder-banner .owl-dots .owl-dot span {
+    width: 12px;
+    height: 12px;
+    background: rgba(39, 37, 37, 0.5) !important;
+    margin: 5px 5px;
+    border-radius: 50%;
+    display: block;
+    transition: 0.3s;
+}
+
+.silder-banner .owl-dots .owl-dot.active span {
+    background: #fa8729 !important; 
+    transform: scale(0.9);
+}
+
+        
+
+        
+
+     /* banner section  end  */
+
+
+
+     /* product section start  */
+
+     .product-section{
+        padding: 50p x0;
+     }
+
+     .product-section .hed{
+        padding-top: 70px;
+        padding-bottom: 10px;
+     }
+
+     .product-section .hed a{
+        color: #fa8729;
+        font-size: 15px;
+        text-transform: uppercase;
+     }
+
+
+      .product-section .hed a:hover{
+        color: #fff;
+        transition: ease-in-out;
+        
+     }
+     .product-section .hed a span{
+        margin-left: 10px ;
+     }
+
+     .product-section .hed .tex span{
+        font-size: 25px;
+        text-transform: uppercase;
+        font-weight: 700;
+
+     }
+
+     .product-section .product-part .under-line{
+        width: 100%;
+        height: 5px;
+        background: #af4c18;
+     }
+
+     .product-section .product-part .under-line .prg{
+        width: 4%;
+        height: 5px;
+        background: #fa8729;
+        
+     }
+
+     .product-section .product .pro1{
+        padding: 20px ;
+        background: #fff;
+        margin: auto;
+     }
+
+    .product-part {
+        padding-bottom: 15px ;
+     }
+     .product{
+        padding: 20px 0;
+     }
+
+     .product-section .product .pro1{
+        padding: 20px 0  ;
+        margin: 10px 0;
+        
+     }
+
+     .product-section .product .pro1 h5{
+        font-weight: 700;
+        font-size: 16px ;
+        text-transform: uppercase;
+        padding-top: 40px;
+
+     }
+
+     .product-section .product .pro1 p{
+        font-weight: 400;
+        font-size: 12px ;
+        text-transform: capitalize;
+        padding-top: 20px;
+        line-height: 20pt;
+        
+     }
+
+     .product-section .product .pro1 a{
+        color: #fa8729;
+        font-weight: 700;
+        font-size: 16px ;
+        padding: 10px 0;
+        margin: 10px 0;
+        text-transform: uppercase;
+     }
+
+     .product-section .product .pro1 img{
+        padding-top: 35px ;
+        max-height: 150px ;
+     }
+
+     .product-section .product .pro1:hover{
+        border: solid 3px #fa8729;
+        
+     }
+
+
+
+     /* product part end  */
+
+
+     /* support par start */
+
+     .support-section .support-part{
+        padding: 70px 0;
+     }
+
+     .support-section .support-part .like{
+        margin-bottom: 10px;
+     }
+
+     
+
+
+     /* support par end  */
+
+
+
+     /* contact part start  */
+
+     .contact{
+        background: #000;
+        opacity: 75%;
+        padding: 20px 0;
+        color: #fff;
+     }
+
+     .contact-part .contact h5{
+        text-transform: uppercase;
+        font-weight: 700;
+        font-size: 16px;
+        color: #fff;
+        padding: 25px 0;
+     }
+
+     .contact-part .contact p{
+        text-transform: capitalize;
+        font-size: 12px ;
+        padding: 10px 0;
+        
+     }
+     .contact-part .contact .con-item{
+        /* margin-left: 50px ; */
+        padding-bottom: 30px ;
+        text-align: start;
+        padding-left: 50px ;
+     }
+
+    
+
+     .contact-part .contact .con-item .social i{
+        padding-right: 30px ;
+        font-size: 16px  ;
+     }
+
+     .contact-part .contact .con-item .icons i:hover{
+        color: #af4c18;
+     }
+
+
+     .contact-part .contact .con-item  .c-t{
+        margin-left: 220px;
+        padding: 10px;
+        border-radius: 50%;
+        border: solid 5px #af4c18;
+        position: relative;
+        top: -60%;
+        font-size: 30px;
+        color: #af4c18;
+        }
+
+        .contact-part .contact .con-item  .c-t i{
+            color: #af4c18;
+            height: 30px ;
+            width: 35px ;
+        }
+
+        .contact-part .contact .con-item  .c-t:hover{
+            border: solid 5px #fff;
+        }
+
+        .contact-part .contact .con-item  .c-t:hover i{
+            color: #fff;
+        }
+
+
+     /* contact part end  */
+
+
+     /* footer part start  */
+
+        .footer{
+            padding: 15px ;
+            background: #f5893f;
+            
+        }
+
+        .footer span{
+            color: #000;
+            margin-left: 30px ;
+            margin: auto 0;
+            font-size: 12px ;
+        }
+
+     /* footer part end  */
+
+
+     /* about page start  */
+
+
+
+     .about-banner{
+        background:url(../images/About-Us_2.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        /* max-width: 100% */
+        padding-top: 100px ;
+        padding-bottom: 15px ;
+     }
+     
+     .about-banner .about-content h6{
+        padding-left: 15px ;
+     }
+
+     .about-banner .about-content h6 span,a:hover{
+
+
+        color: #af4c18;
+        
+        
+     }
+
+     .about{
+        background: #fff;
+        padding-bottom: 500px ;
+        padding-top: 50px ;
+        padding-left: 30px ;
+
+     }
+
+     .about .text .option span{
+        padding-right: 10px ;
+     }
+
+     .about .text .option span i{
+        color: #f5893f;
+        font-size: 20px;
+        
+     }
+
+     .about .text .option p{
+        font-size: 14px ;
+        padding: 5px 0;
+        color: #000;
+     }
+
+     .about .text p{
+        font-size: 14px ;
+        color: #000;
+        padding-bottom: 42px ;
+     }
+
+     .about .text h4{
+        font-size: 26px ;
+        text-transform: uppercase;
+        color: #000;
+        font-weight: 600;
+     }
+
+     .about .text h6{
+        font-size: 18px;
+        font-weight: 600;
+        padding-top: 40px ;
+        padding-bottom: 20px ;
+     }
+     
+
+     /* about page end  */
+
+
+     /* contact page start  */
+
+     .contact-banner{
+        background:url(../images/Contact-Us_5.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        /* max-width: 100% */
+        padding-top: 100px ;
+        padding-bottom: 15px ;
+     }
+
+
+     .info h6{
+        font-weight: 500;
+        padding-top: 60px ;
+        padding-bottom: 18px ;
+        text-transform: capitalize;
+        font-size: 22px ;
+     }
+
+     .info p{
+        font-size: 14px ;
+        padding-bottom: 35px ;
+     }
+
+
+     .forom .name{
+        width: 48%;
+        margin-right: 14.7px ;
+        margin-bottom: 10px ;
+        padding: 10px 10px ;
+        border: none;
+        border: solid 1px #b3b1b1;
+     }
+
+     .forom .name:last-child{
+        margin-left: 0;
+     }
+
+
+     .send-button .send{
+        padding: 10px 45px ;
+        background: #f5893f;
+        border: none;
+        text-transform: uppercase;
+        font-size: 14px ;
+        color: #fff;
+        
+
+     }
+
+     .send-button .send:hover{
+        background: #c76835;
+        transition: ease-in 0.2s;
+     }
+     /* contact page end  */
+
+
+
+     /* details page start  */
+
+     .details-banner{
+        background:url(../images/Details.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        /* max-width: 100% */
+        padding-top: 100px ;
+        padding-bottom: 15px ;
+     }
+
+    /* Details Page General */
+
+    .actv{
+      color: #af4c18;
+    }
+      .details {
+         background: #fff;
+         padding-top: 50px;
+         padding-bottom: 500px; 
+      }
+
+      /* Left Side: Image Styling */
+      .details .p-img {
+         border: 1px solid #e1e1e1;
+         padding: 20px;
+         margin-bottom: 15px;
+      }
+
+      .details .p-img .imag {
+         padding: 40px 0; 
+      }
+
+      .details .p-img .larg-text {
+         padding: 10px 0 0 10px;
+      }
+
+      .details .p-img .larg-text a {
+         color: #f5893f;
+         text-transform: uppercase;
+         font-weight: 600;
+         text-decoration: none;
+         font-size: 14px;
+      }
+
+      /* Thumbnails */
+      .thumbnail-row .thumb-box {
+         border: 1px solid #e1e1e1;
+         padding: 10px;
+         cursor: pointer;
+         transition: 0.3s;
+      }
+
+      .thumbnail-row .thumb-box:hover,
+      .thumbnail-row .thumb-box.active-thumb {
+         border-color: #f5893f;
+      }
+
+      /* Right Side: Product Info Styling */
+      .product-info {
+         padding-left: 30px;
+      }
+
+      .info-title {
+         font-size: 28px;
+         font-weight: 700;
+         color: #333;
+         text-transform: uppercase;
+         margin-bottom: 15px;
+      }
+
+      .info-line {
+         border-top: 2px solid #ddd;
+         opacity: 1;
+         margin-bottom: 30px;
+      }
+
+      /* Info Table */
+      .info-table td {
+         padding: 8px 0;
+         color: #555;
+         font-size: 15px;
+      }
+
+      .info-table td:first-child {
+         width: 35%; 
+         font-weight: 700;
+         color: #333;
+      }
+
+      .info-table td:nth-child(2) {
+         width: 5%; 
+         text-align: center;
+      }
+
+      /* Price Specifics */
+      .small-text {
+         font-size: 12px;
+         font-weight: 400;
+         color: #777;
+         text-transform: none;
+      }
+
+      .price-text {
+         color: #f5893f;
+         font-size: 28px;
+         font-weight: bold;
+      }
+
+      /* Order Button */
+      .btn-order {
+         background-color: #f5893f;
+         color: #fff;
+         padding: 12px 30px;
+         font-size: 16px;
+         font-weight: 600;
+         text-transform: uppercase;
+         border-radius: 2px;
+         border: none;
+         transition: all 0.3s ease;
+         display: inline-block;
+      }
+
+      .btn-order:hover {
+         background-color: #af4c18;
+         color: #fff;
+      }
+
+      /* Mobile Responsive Adjustment */
+      @media (max-width: 768px) {
+         .product-info {
+            padding-left: 0;
+            margin-top: 30px;
+         }
+         .info-table td:first-child {
+            width: 40%;
+         }
+      }
+
+
+      /* Zoom Container Styling */
+     
+#main-product-image {
+    max-width: 450px;  
+    max-height: 400px; 
+    width: auto;      
+    height: auto;
+    display: block;
+    margin: 0 auto; 
+    cursor: zoom-in;
+}
+
+
+.zoom-area {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    min-height: 300px;
+    overflow: hidden;
+}
+      .zoom-area img {
+         transition: transform 0.1s ease;
+         width: 100%;
+         display: block;
+      }
+
+      /* Thumbnails Pointer */
+      .thumb-box {
+         cursor: pointer;
+      }
+
+     /* details page end  */
+
+
+     
+
+html::-webkit-scrollbar, 
+body::-webkit-scrollbar {
+    display: none !important; 
+    width: 0px;
+    background: transparent;
+}
+
+
+html, body {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+    overflow-y: scroll; 
+}
